@@ -16,5 +16,5 @@ hwg-ml config show
 Submit a project directory or a single file:
 
 ```sh
-hwg-ml submit src data
+hwg-ml submit .
 ```
