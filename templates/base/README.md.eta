@@ -1,0 +1,30 @@
+# <%= it.name %>
+
+<%= it.title %>
+
+Run `uv sync` in this directory to install the Python environment.
+<% if (it.course === "ml") { %>
+
+Start `uv run jupyter notebook` and open `src/notebook.ipynb`.
+The notebook loads `data/sample.csv`.
+<% } else { %>
+
+Set `ACADEMICCLOUD_API_KEY` in a local `.env` file and run
+`uv run examples/llms/gwdg/gwdg_api.py`.
+
+Start with `uv run examples/audio/tts.py` for text to speech.
+The other audio examples require Apple Silicon. Audio models download on first use.
+<% } %>
+
+## Updates
+
+Run `hwg-ml update` to sync the latest course dependencies.
+Use `uv add` for packages specific to your project. Keep `uv.lock` and
+`.hwg-ml.yaml` in version control.
+
+## Submission
+
+Open `hwg-ml` and choose **Settings** to save your course token.
+All workdirs using this course share the same token.
+Select **Submit Project** to review your files and confirm the upload.
+The token determines your group and project.

@@ -1,0 +1,12 @@
+[project]
+name = "<%= it.name %>"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = ["hwg-ml-dependencies[<%= it.course %>]"]
+
+[tool.uv.sources]
+<% if (it.local) { %>
+hwg-ml-dependencies = { path = <%= JSON.stringify(it.local) %> }
+<% } else { %>
+hwg-ml-dependencies = { git = "https://github.com/hwg-ml/project-template.git", rev = <%= JSON.stringify(it.ref) %> }
+<% } %>

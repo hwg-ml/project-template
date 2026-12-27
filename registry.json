@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "courses": {
+    "ml": "Machine Learning",
+    "atit": "Advanced Topics in IT"
+  }
+}

@@ -1,20 +1,16 @@
-## Project Submission
+# HWG-ML project templates
 
-Configure the access token provided for the submission platform once:
+This repository supplies the [HWG-ML CLI](https://github.com/hwg-ml/cli) with
+starter files and the Python package `hwg-ml-dependencies`.
 
-```sh
-hwg-ml config init --token YOUR_TOKEN
-```
+| Course                | Extra  | Contents                                                            |
+| --------------------- | ------ | ------------------------------------------------------------------- |
+| Machine Learning      | `ml`   | Jupyter notebook, sample CSV, data analysis and scikit-learn        |
+| Advanced Topics in IT | `atit` | GWDG API, LangChain and audio examples. MLX requires Apple Silicon. |
 
-The token is saved in your local CLI configuration. You can check the configured
-server and whether a token is set with:
+## Create a project
 
-```sh
-hwg-ml config show
-```
-
-Submit a project directory or a single file:
-
-```sh
-hwg-ml submit .
-```
+Install the CLI, Git and uv. Select **Create Project** in `hwg-ml` or run
+`hwg-ml init`. Choose your course, name the project and review the setup
+before confirming. The wizard installs dependencies and initializes Git by
+default. If you skip installation, run `uv sync` inside the new directory.
